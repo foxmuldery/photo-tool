@@ -365,7 +365,39 @@ input[type=text].small{flex:1;height:36px;padding:0 10px;font-size:13.5px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
 }
+
+.ag47-shelf{max-width:1280px;margin:18px auto 0;padding:0 16px}
+.ag47-shelf-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:12px;border:1px solid rgba(128,128,128,.22);background:rgba(128,128,128,.06)}
+.ag47-shelf-kicker{font-size:11px;letter-spacing:.08em;opacity:.68;margin:0 0 3px}
+.ag47-shelf-title{font-size:14.5px;font-weight:700;margin:0 0 3px}
+.ag47-shelf-desc{font-size:12.5px;opacity:.78;margin:0;line-height:1.45}
+.ag47-shelf-actions{display:flex;flex-wrap:wrap;gap:8px}
+.ag47-shelf-btn{display:inline-flex;align-items:center;padding:8px 14px;border-radius:8px;font-size:12.5px;font-weight:700;text-decoration:none;border:1px solid currentColor}
+.ag47-shelf-btn:hover{opacity:.82}
+
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "老y照片边框生成器",
+  "url": "https://tool.foxlaoy.com/",
+  "applicationCategory": "PhotographyApplication",
+  "operatingSystem": "Web",
+  "description": "纯浏览器本地运行的免费照片加白边、黑边和文字备注工具，不上传照片，支持批量导出与 ZIP 打包。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Foxlaoy Labs（老y）",
+    "url": "https://apps.foxlaoy.com/"
+  }
+}
+</script>
 </head>
 <body>
 <noscript>
@@ -549,6 +581,20 @@ input[type=text].small{flex:1;height:36px;padding:0 10px;font-size:13.5px}
       </section>
     </aside>
   </main>
+
+  <section class="ag47-shelf" aria-label="同作者离线黑白相机推荐">
+    <div class="ag47-shelf-card">
+      <div>
+        <p class="ag47-shelf-kicker">FROM FOXLAOY LABS · 老y的离线黑白相机</p>
+        <p class="ag47-shelf-title">Ag47：黑白胶片相机（Ag47 Film）</p>
+        <p class="ag47-shelf-desc">自带 7 款博物馆级无水印画廊装裱与 81 波段银盐物理暗房，纯本地离线、零账号、一次性买断无订阅。</p>
+      </div>
+      <div class="ag47-shelf-actions">
+        <a class="ag47-shelf-btn" href="https://ag47.foxlaoy.com/?utm_source=photo_tool&amp;utm_medium=cross_promo&amp;utm_campaign=photo_footer" target="_blank" rel="noopener">了解 Ag47 ↗</a>
+        <a class="ag47-shelf-btn" href="https://apps.foxlaoy.com/?utm_source=photo_tool&amp;utm_medium=cross_promo&amp;utm_campaign=photo_footer" target="_blank" rel="noopener" style="opacity:.78">全部小工具</a>
+      </div>
+    </div>
+  </section>
 
   <footer class="footer">
     <div>开发者：老y <span class="sep">|</span>
